@@ -1,0 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&display=swap');
+:root{--night:#1b1440;--deep:#120c2e;--glow:#ffc857;--mist:#cdb8ff;--parch:#f5ead3}
+body:not(.customer-account-page){background:radial-gradient(ellipse at 50% -10%,#3a2a7a 0%,#1b1440 40%,#120c2e 100%) fixed!important}
+canvas#ff{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+main.wrap,.footer,.admin-app,.login-shell{position:relative;z-index:1}
+h1,h2,.brand-name,.footer-brand h2,.login-card h1{font-family:'Aref Ruqaa',Vazirmatn,serif}
+.brand-name,.brand-mark{text-shadow:0 0 18px rgba(255,200,87,.55)}
+.btn-gold{box-shadow:0 0 22px rgba(255,200,87,.38)}.hero{box-shadow:0 0 60px rgba(124,90,214,.35)}
+:focus-visible{outline:3px solid #ffc857;outline-offset:3px}
+.hero-copy h1{text-shadow:0 0 30px rgba(205,184,255,.6)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
